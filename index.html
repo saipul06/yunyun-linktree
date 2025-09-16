@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Yunyun Digital Space — Linktree</title>
+  <style>
+    :root{
+      --bg:#ffffff;
+      --accent:#ff69b4; /* pink */
+      --accent-2:#ffc0dd;
+      --text:#222;
+      --muted:#6b6b6b;
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background: linear-gradient(180deg, #fff 0%, #fff 60%, #fff0f6 100%);
+      color:var(--text);
+      padding:32px;
+    }
+
+    .card{
+      width:100%; max-width:420px; background:var(--bg); border-radius:14px; box-shadow:0 8px 30px rgba(0,0,0,0.08);
+      padding:28px; text-align:center; border:1px solid rgba(255,105,180,0.06);
+    }
+
+    .avatar{
+      width:96px; height:96px; border-radius:50%; margin:0 auto 12px; overflow:hidden; border:4px solid var(--accent-2);
+      display:inline-block; background:linear-gradient(135deg,var(--accent),var(--accent-2));
+    }
+    .avatar img{width:100%; height:100%; object-fit:cover; display:block}
+
+    h1{margin:8px 0 4px; font-size:20px}
+    p.bio{margin:0 0 18px; color:var(--muted); font-size:14px}
+
+    .links{display:flex; flex-direction:column; gap:12px; margin-bottom:14px}
+    .links a{
+      display:block; text-decoration:none; padding:12px 14px; border-radius:10px; font-weight:600; color:white;
+      background:linear-gradient(90deg,var(--accent),#ff85c2); box-shadow:0 6px 18px rgba(255,105,180,0.12);
+      transition:transform .14s ease, box-shadow .14s ease; text-align:center;
+    }
+    .links a.small{background:transparent; color:var(--accent); border:2px solid var(--accent-2); font-weight:600; box-shadow:none}
+    .links a:hover{transform:translateY(-3px); box-shadow:0 10px 30px rgba(255,105,180,0.14)}
+
+    .meta{display:flex; justify-content:space-between; gap:8px; align-items:center; margin-top:6px}
+    .meta .chip{font-size:12px; color:var(--muted)}
+
+    footer{margin-top:18px; font-size:12px; color:var(--muted)}
+
+    /* responsive */
+    @media (max-width:420px){
+      body{padding:18px}
+      .card{padding:20px}
+    }
+  </style>
+</head>
+<body>
+  <main class="card" role="main">
+    <a href="#" aria-label="Yunyun profile link">
+      <div class="avatar">
+        <img src="https://via.placeholder.com/300x300.png?text=Y" alt="Yunyun" />
+      </div>
+    </a>
+
+    <h1>Yunyun — Rumah Digital</h1>
+    <p class="bio">Semua link penting untuk website, akun, dan keamanan ada di sini. Klik untuk buka.</p>
+
+    <nav class="links" aria-label="Linktree links">
+      <a href="#" target="_blank">1. Website Pribadi</a>
+      <a href="#" target="_blank">2. Blog &amp; Artikel</a>
+      <a href="#" target="_blank">3. Portofolio Online</a>
+      <a href="#" target="_blank">4. Toko Online (Marketplace)</a>
+      <a href="#" target="_blank">5. Password Manager (Vault)</a>
+      <a href="#" target="_blank">6. Email Utama</a>
+      <a href="#" target="_blank">7. Drive Penyimpanan Cloud</a>
+      <a href="#" target="_blank">8. Dashboard Sosial Media</a>
+      <a href="#" target="_blank">9. Forum Komunitas</a>
+      <a href="#" target="_blank">10. Pusat Keamanan Akun</a>
+    </nav>
+
+    <div class="meta">
+      <div class="chip">Terakhir diupdate: 2025</div>
+      <div class="chip">© Yunyun</div>
+    </div>
+
+    <footer>
+      Tips: ganti `href="#"` dengan link nyata (awalan <code>https://</code>) agar tombol membuka halaman.
+    </footer>
+  </main>
+</body>
+</html>
